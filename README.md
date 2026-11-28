@@ -34,6 +34,7 @@ The remarkable progress of generative models has equipped AI systems with human-
 * SuperNI Benchmark [[Paper]](https://arxiv.org/pdf/2204.07705)
 * Long Sequence Benchmark [[Paper]](https://arxiv.org/pdf/2301.12314)
 * Standard CL Benchmark [[Paper]](https://proceedings.neurips.cc/paper/2015/file/250cf8b51c773f3f8dc8b4be867a9a02-Paper.pdf)
+* Continual-ARC Benchmark [[Paper]](https://arxiv.org/pdf/2611.14505) [[Code]](https://github.com/unifyai/continual-arc)
 
 ### Multimodal Large Language Model
 * MCITlib Benchmark [[Paper]](https://arxiv.org/pdf/2508.07307)
