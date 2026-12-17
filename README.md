@@ -92,6 +92,7 @@ The remarkable progress of generative models has equipped AI systems with human-
 
 | Paper | Venue | Code |
 |---|---:|---|
+| [Good Experience Maximization](https://openreview.net/forum?id=EV9wwDLFGj) | ICML 2026 Workshop (DEMO) | - |
 | [Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction](https://aclanthology.org/2025.naacl-long.205.pdf) | NAACL 2025 | - |
 | [Empowering Math Problem Generation and Reasoning for Large Language Model via Synthetic Data based Continual Learning Framework](https://aclanthology.org/2025.emnlp-main.1223.pdf) | EMNLP 2025 | - |
 | [Data-Efficient Selection via Grammatical Complexity in Continual Pre-training of Domain-Specific LLMs](https://aclanthology.org/2025.emnlp-main.1121.pdf) | EMNLP 2025 | [Code](https://github.com/PPMark0712/CDF-GC) |
@@ -114,6 +115,7 @@ The remarkable progress of generative models has equipped AI systems with human-
 
 | Paper | Venue | Code |
 |---|---:|---|
+| [Endogenous Forgetting in RL Post-Training](https://arxiv.org/abs/2611.35529) | arXiv 2026 | - |
 | [Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897) | ICML 2026 | [Code](http://idanshenfeld.com/SDFT) |
 
 ## 👓 Continual Learning in Multimodal Large Language Model
